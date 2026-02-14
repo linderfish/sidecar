@@ -21,6 +21,7 @@ import (
 	_ "github.com/marcus/sidecar/internal/adapter/geminicli"
 	_ "github.com/marcus/sidecar/internal/adapter/kiro"
 	_ "github.com/marcus/sidecar/internal/adapter/opencode"
+	_ "github.com/marcus/sidecar/internal/adapter/openclaw"
 	_ "github.com/marcus/sidecar/internal/adapter/pi"
 	_ "github.com/marcus/sidecar/internal/adapter/warp"
 	"github.com/marcus/sidecar/internal/app"
